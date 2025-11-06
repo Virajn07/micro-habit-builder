@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment Variables - VERY IMPORTANT
+# Contains secrets and should NEVER be committed.
+.env
+*.env
+
+# IDE / Editor specific
+.idea/
+.vscode/
+
+# Database files
+*.db
+*.sqlite3
+
+# Instance & State folders
+instance/
+state/
+
+# --- PROJECT SPECIFIC RULES BASED ON YOUR ERRORS ---
+
+# Ignore ALL data folders. This is where your large CSVs are.
+backend/data/
+
+# Ignore ALL ML model folders and files.
+# This will ignore .zip, .safetensors, .joblib, etc. inside it.
+backend/ml_models/
+
+# Ignore the proj folder as requested initially
+backend/proj/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
